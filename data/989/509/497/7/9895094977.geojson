@@ -1,0 +1,77 @@
+{
+  "id": 9895094977,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"82.21346,17.88659,82.21346,17.88659",
+    "geom:latitude":17.88659,
+    "geom:longitude":82.21346,
+    "gn:population":1004047,
+    "iso:country":"IN",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 12680239 (Alluri Sitharama Raju): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/12680239"
+        },
+        {
+            "citation":"GeoNames division 12680239 (Alluri Sitharama Raju): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/12680239"
+        },
+        {
+            "citation":"GeoNames division 12680239 (Alluri Sitharama Raju): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12680239"
+        },
+        {
+            "citation":"GeoNames division 12680239 (Alluri Sitharama Raju): a level 2 division under GeoNames division 1278629 (State of Andhra Pradesh).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12680239"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Alluri Sitharama Raju"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632469,
+        85672141,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":12680239
+    },
+    "wof:country":"IN",
+    "wof:geomhash":"2a7795ab52ee70984bc207f2f275699a",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632469,
+            "county_id":9895094977,
+            "region_id":85672141
+        }
+    ],
+    "wof:id":9895094977,
+    "wof:lastmodified":1795895716,
+    "wof:name":"Alluri Sitharama Raju",
+    "wof:parent_id":85672141,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-in",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    82.21346,
+    17.88659,
+    82.21346,
+    17.88659
+],
+  "geometry": {"coordinates":[82.21346,17.88659],"type":"Point"}
+}

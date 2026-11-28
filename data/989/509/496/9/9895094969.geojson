@@ -1,0 +1,76 @@
+{
+  "id": 9895094969,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"94.21483,24.40904,94.21483,24.40904",
+    "geom:latitude":24.40904,
+    "geom:longitude":94.21483,
+    "iso:country":"IN",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 11875595 (Tengnoupal): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/11875595"
+        },
+        {
+            "citation":"GeoNames division 11875595 (Tengnoupal): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/11875595"
+        },
+        {
+            "citation":"GeoNames division 11875595 (Tengnoupal): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11875595"
+        },
+        {
+            "citation":"GeoNames division 11875595 (Tengnoupal): a level 2 division under GeoNames division 1263706 (Manipur).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/11875595"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Tengnoupal"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632469,
+        85672183,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":11875595
+    },
+    "wof:country":"IN",
+    "wof:geomhash":"5ac20c83dd899594e2128b829946533b",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632469,
+            "county_id":9895094969,
+            "region_id":85672183
+        }
+    ],
+    "wof:id":9895094969,
+    "wof:lastmodified":1795895716,
+    "wof:name":"Tengnoupal",
+    "wof:parent_id":85672183,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-in",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    94.21483,
+    24.40904,
+    94.21483,
+    24.40904
+],
+  "geometry": {"coordinates":[94.21483,24.40904],"type":"Point"}
+}

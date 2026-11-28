@@ -1,0 +1,77 @@
+{
+  "id": 9895094981,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"80.24721,16.82047,80.24721,16.82047",
+    "geom:latitude":16.82047,
+    "geom:longitude":80.24721,
+    "gn:population":2218591,
+    "iso:country":"IN",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 12680255 (NTR): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/12680255"
+        },
+        {
+            "citation":"GeoNames division 12680255 (NTR): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/12680255"
+        },
+        {
+            "citation":"GeoNames division 12680255 (NTR): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12680255"
+        },
+        {
+            "citation":"GeoNames division 12680255 (NTR): a level 2 division under GeoNames division 1278629 (State of Andhra Pradesh).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12680255"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "NTR"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632469,
+        85672141,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":12680255
+    },
+    "wof:country":"IN",
+    "wof:geomhash":"668fdba98dd94414061417f83d7f6d58",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632469,
+            "county_id":9895094981,
+            "region_id":85672141
+        }
+    ],
+    "wof:id":9895094981,
+    "wof:lastmodified":1795895716,
+    "wof:name":"NTR",
+    "wof:parent_id":85672141,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-in",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    80.24721,
+    16.82047,
+    80.24721,
+    16.82047
+],
+  "geometry": {"coordinates":[80.24721,16.82047],"type":"Point"}
+}

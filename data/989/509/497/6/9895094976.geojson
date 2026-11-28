@@ -1,0 +1,77 @@
+{
+  "id": 9895094976,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"92.96551,22.97644,92.96551,22.97644",
+    "geom:latitude":22.97644,
+    "geom:longitude":92.96551,
+    "gn:population":28488,
+    "iso:country":"IN",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 12572557 (Hnahthial): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/12572557"
+        },
+        {
+            "citation":"GeoNames division 12572557 (Hnahthial): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/12572557"
+        },
+        {
+            "citation":"GeoNames division 12572557 (Hnahthial): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12572557"
+        },
+        {
+            "citation":"GeoNames division 12572557 (Hnahthial): a level 2 division under GeoNames division 1262963 (Mizoram).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12572557"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Hnahthial"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632469,
+        85672263,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":12572557
+    },
+    "wof:country":"IN",
+    "wof:geomhash":"4e5102c962225bb7fa35644e9744e016",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632469,
+            "county_id":9895094976,
+            "region_id":85672263
+        }
+    ],
+    "wof:id":9895094976,
+    "wof:lastmodified":1795895716,
+    "wof:name":"Hnahthial",
+    "wof:parent_id":85672263,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-in",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    92.96551,
+    22.97644,
+    92.96551,
+    22.97644
+],
+  "geometry": {"coordinates":[92.96551,22.97644],"type":"Point"}
+}

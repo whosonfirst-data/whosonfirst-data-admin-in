@@ -1,0 +1,76 @@
+{
+  "id": 9895094968,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"93.18834,24.26125,93.18834,24.26125",
+    "geom:latitude":24.26125,
+    "geom:longitude":93.18834,
+    "iso:country":"IN",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 11875590 (Pherzawl): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/11875590"
+        },
+        {
+            "citation":"GeoNames division 11875590 (Pherzawl): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/11875590"
+        },
+        {
+            "citation":"GeoNames division 11875590 (Pherzawl): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11875590"
+        },
+        {
+            "citation":"GeoNames division 11875590 (Pherzawl): a level 2 division under GeoNames division 1263706 (Manipur).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/11875590"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Pherzawl"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632469,
+        85672183,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":11875590
+    },
+    "wof:country":"IN",
+    "wof:geomhash":"73179da3d49e64064a5cf9749b0c022b",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632469,
+            "county_id":9895094968,
+            "region_id":85672183
+        }
+    ],
+    "wof:id":9895094968,
+    "wof:lastmodified":1795895716,
+    "wof:name":"Pherzawl",
+    "wof:parent_id":85672183,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-in",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    93.18834,
+    24.26125,
+    93.18834,
+    24.26125
+],
+  "geometry": {"coordinates":[93.18834,24.26125],"type":"Point"}
+}

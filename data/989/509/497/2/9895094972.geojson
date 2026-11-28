@@ -1,0 +1,79 @@
+{
+  "id": 9895094972,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"93.03567,27.10528,93.03567,27.10528",
+    "geom:latitude":27.10528,
+    "geom:longitude":93.03567,
+    "gn:population":15358,
+    "iso:country":"IN",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 12572547 (Pakke Kessang): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/12572547"
+        },
+        {
+            "citation":"GeoNames division 12572547 (Pakke Kessang): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/12572547"
+        },
+        {
+            "citation":"GeoNames division 12572547 (Pakke Kessang): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12572547"
+        },
+        {
+            "citation":"GeoNames division 12572547 (Pakke Kessang): a level 2 division under GeoNames division 1278341 (State of Arun\u0101chal Pradesh).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12572547"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Pakke Kessang"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632469,
+        85632701,
+        85672259,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":12572547
+    },
+    "wof:country":"IN",
+    "wof:geomhash":"59bf946f2514f4a2c359310ddda0f02a",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632469,
+            "county_id":9895094972,
+            "disputed_id":85632701,
+            "region_id":85672259
+        }
+    ],
+    "wof:id":9895094972,
+    "wof:lastmodified":1795895716,
+    "wof:name":"Pakke Kessang",
+    "wof:parent_id":85672259,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-in",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    93.03567,
+    27.10528,
+    93.03567,
+    27.10528
+],
+  "geometry": {"coordinates":[93.03567,27.10528],"type":"Point"}
+}

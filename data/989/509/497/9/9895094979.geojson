@@ -1,0 +1,77 @@
+{
+  "id": 9895094979,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"82.08271,16.6422,82.08271,16.6422",
+    "geom:latitude":16.6422,
+    "geom:longitude":82.08271,
+    "gn:population":1719093,
+    "iso:country":"IN",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 12680249 (Konaseema): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/12680249"
+        },
+        {
+            "citation":"GeoNames division 12680249 (Konaseema): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/12680249"
+        },
+        {
+            "citation":"GeoNames division 12680249 (Konaseema): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12680249"
+        },
+        {
+            "citation":"GeoNames division 12680249 (Konaseema): a level 2 division under GeoNames division 1278629 (State of Andhra Pradesh).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12680249"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Konaseema"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632469,
+        85672141,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":12680249
+    },
+    "wof:country":"IN",
+    "wof:geomhash":"489ef72e64868cc4dbb4f565f2d1bab5",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632469,
+            "county_id":9895094979,
+            "region_id":85672141
+        }
+    ],
+    "wof:id":9895094979,
+    "wof:lastmodified":1795895716,
+    "wof:name":"Konaseema",
+    "wof:parent_id":85672141,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-in",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    82.08271,
+    16.6422,
+    82.08271,
+    16.6422
+],
+  "geometry": {"coordinates":[82.08271,16.6422],"type":"Point"}
+}

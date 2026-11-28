@@ -1,0 +1,78 @@
+{
+  "id": 9895094974,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"94.73293,27.92641,94.73293,27.92641",
+    "geom:latitude":27.92641,
+    "geom:longitude":94.73293,
+    "iso:country":"IN",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 12572554 (Lepa Rada): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/12572554"
+        },
+        {
+            "citation":"GeoNames division 12572554 (Lepa Rada): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/12572554"
+        },
+        {
+            "citation":"GeoNames division 12572554 (Lepa Rada): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12572554"
+        },
+        {
+            "citation":"GeoNames division 12572554 (Lepa Rada): a level 2 division under GeoNames division 1278341 (State of Arun\u0101chal Pradesh).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12572554"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Lepa Rada"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632469,
+        85632701,
+        85672259,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":12572554
+    },
+    "wof:country":"IN",
+    "wof:geomhash":"a5ee1048d7c774d856b551c20861b6e2",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632469,
+            "county_id":9895094974,
+            "disputed_id":85632701,
+            "region_id":85672259
+        }
+    ],
+    "wof:id":9895094974,
+    "wof:lastmodified":1795895716,
+    "wof:name":"Lepa Rada",
+    "wof:parent_id":85672259,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-in",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    94.73293,
+    27.92641,
+    94.73293,
+    27.92641
+],
+  "geometry": {"coordinates":[94.73293,27.92641],"type":"Point"}
+}

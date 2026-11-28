@@ -1,0 +1,76 @@
+{
+  "id": 9895094964,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"86.97852,23.68127,86.97852,23.68127",
+    "geom:latitude":23.68127,
+    "geom:longitude":86.97852,
+    "iso:country":"IN",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 11875580 (Paschim Bardhaman): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/11875580"
+        },
+        {
+            "citation":"GeoNames division 11875580 (Paschim Bardhaman): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/11875580"
+        },
+        {
+            "citation":"GeoNames division 11875580 (Paschim Bardhaman): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11875580"
+        },
+        {
+            "citation":"GeoNames division 11875580 (Paschim Bardhaman): a level 2 division under GeoNames division 1252881 (West Bengal).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/11875580"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Paschim Bardhaman"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632469,
+        85672219,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":11875580
+    },
+    "wof:country":"IN",
+    "wof:geomhash":"3cedd99c82afb3827a181a1c62390b61",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632469,
+            "county_id":9895094964,
+            "region_id":85672219
+        }
+    ],
+    "wof:id":9895094964,
+    "wof:lastmodified":1795895716,
+    "wof:name":"Paschim Bardhaman",
+    "wof:parent_id":85672219,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-in",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    86.97852,
+    23.68127,
+    86.97852,
+    23.68127
+],
+  "geometry": {"coordinates":[86.97852,23.68127],"type":"Point"}
+}

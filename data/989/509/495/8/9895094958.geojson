@@ -1,0 +1,78 @@
+{
+  "id": 9895094958,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"93.63373,27.69489,93.63373,27.69489",
+    "geom:latitude":27.69489,
+    "geom:longitude":93.63373,
+    "iso:country":"IN",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 11875510 (Kra Daadi): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/11875510"
+        },
+        {
+            "citation":"GeoNames division 11875510 (Kra Daadi): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/11875510"
+        },
+        {
+            "citation":"GeoNames division 11875510 (Kra Daadi): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11875510"
+        },
+        {
+            "citation":"GeoNames division 11875510 (Kra Daadi): a level 2 division under GeoNames division 1278341 (State of Arun\u0101chal Pradesh).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/11875510"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Kra Daadi"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632469,
+        85632701,
+        85672259,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":11875510
+    },
+    "wof:country":"IN",
+    "wof:geomhash":"5960084c30e4fd17415b3c8e7a803c74",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632469,
+            "county_id":9895094958,
+            "disputed_id":85632701,
+            "region_id":85672259
+        }
+    ],
+    "wof:id":9895094958,
+    "wof:lastmodified":1795895716,
+    "wof:name":"Kra Daadi",
+    "wof:parent_id":85672259,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-in",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    93.63373,
+    27.69489,
+    93.63373,
+    27.69489
+],
+  "geometry": {"coordinates":[93.63373,27.69489],"type":"Point"}
+}

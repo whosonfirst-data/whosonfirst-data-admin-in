@@ -1,0 +1,76 @@
+{
+  "id": 9895094960,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"73.60848,23.13057,73.60848,23.13057",
+    "geom:latitude":23.13057,
+    "geom:longitude":73.60848,
+    "iso:country":"IN",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 11875528 (Mahisagar): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/11875528"
+        },
+        {
+            "citation":"GeoNames division 11875528 (Mahisagar): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/11875528"
+        },
+        {
+            "citation":"GeoNames division 11875528 (Mahisagar): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11875528"
+        },
+        {
+            "citation":"GeoNames division 11875528 (Mahisagar): a level 2 division under GeoNames division 1270770 (State of Gujar\u0101t).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/11875528"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Mahisagar"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632469,
+        85672249,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":11875528
+    },
+    "wof:country":"IN",
+    "wof:geomhash":"ee472ed5fdbe27fbfeebdaf172a66bf5",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632469,
+            "county_id":9895094960,
+            "region_id":85672249
+        }
+    ],
+    "wof:id":9895094960,
+    "wof:lastmodified":1795895716,
+    "wof:name":"Mahisagar",
+    "wof:parent_id":85672249,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-in",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    73.60848,
+    23.13057,
+    73.60848,
+    23.13057
+],
+  "geometry": {"coordinates":[73.60848,23.13057],"type":"Point"}
+}

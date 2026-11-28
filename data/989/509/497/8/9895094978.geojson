@@ -1,0 +1,77 @@
+{
+  "id": 9895094978,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"78.64818,13.90949,78.64818,13.90949",
+    "geom:latitude":13.90949,
+    "geom:longitude":78.64818,
+    "gn:population":1697308,
+    "iso:country":"IN",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 12680241 (Annamayya): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/12680241"
+        },
+        {
+            "citation":"GeoNames division 12680241 (Annamayya): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/12680241"
+        },
+        {
+            "citation":"GeoNames division 12680241 (Annamayya): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12680241"
+        },
+        {
+            "citation":"GeoNames division 12680241 (Annamayya): a level 2 division under GeoNames division 1278629 (State of Andhra Pradesh).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12680241"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Annamayya"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632469,
+        85672141,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":12680241
+    },
+    "wof:country":"IN",
+    "wof:geomhash":"f76c24678e028cb94686d14290291a93",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632469,
+            "county_id":9895094978,
+            "region_id":85672141
+        }
+    ],
+    "wof:id":9895094978,
+    "wof:lastmodified":1795895716,
+    "wof:name":"Annamayya",
+    "wof:parent_id":85672141,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-in",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    78.64818,
+    13.90949,
+    78.64818,
+    13.90949
+],
+  "geometry": {"coordinates":[78.64818,13.90949],"type":"Point"}
+}

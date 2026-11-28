@@ -1,0 +1,77 @@
+{
+  "id": 9895094975,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"93.09135,23.84861,93.09135,23.84861",
+    "geom:latitude":23.84861,
+    "geom:longitude":93.09135,
+    "gn:population":50591,
+    "iso:country":"IN",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 12572555 (Saitual): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/12572555"
+        },
+        {
+            "citation":"GeoNames division 12572555 (Saitual): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/12572555"
+        },
+        {
+            "citation":"GeoNames division 12572555 (Saitual): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12572555"
+        },
+        {
+            "citation":"GeoNames division 12572555 (Saitual): a level 2 division under GeoNames division 1262963 (Mizoram).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12572555"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Saitual"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632469,
+        85672263,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":12572555
+    },
+    "wof:country":"IN",
+    "wof:geomhash":"7fb46e5ca11c194a956d43749d968906",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632469,
+            "county_id":9895094975,
+            "region_id":85672263
+        }
+    ],
+    "wof:id":9895094975,
+    "wof:lastmodified":1795895716,
+    "wof:name":"Saitual",
+    "wof:parent_id":85672263,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-in",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    93.09135,
+    23.84861,
+    93.09135,
+    23.84861
+],
+  "geometry": {"coordinates":[93.09135,23.84861],"type":"Point"}
+}

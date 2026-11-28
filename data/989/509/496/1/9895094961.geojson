@@ -1,0 +1,76 @@
+{
+  "id": 9895094961,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"73.39194,23.46203,73.39194,23.46203",
+    "geom:latitude":23.46203,
+    "geom:longitude":73.39194,
+    "iso:country":"IN",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 11875529 (Arvalli): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/11875529"
+        },
+        {
+            "citation":"GeoNames division 11875529 (Arvalli): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/11875529"
+        },
+        {
+            "citation":"GeoNames division 11875529 (Arvalli): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11875529"
+        },
+        {
+            "citation":"GeoNames division 11875529 (Arvalli): a level 2 division under GeoNames division 1270770 (State of Gujar\u0101t).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/11875529"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Arvalli"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632469,
+        85672249,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":11875529
+    },
+    "wof:country":"IN",
+    "wof:geomhash":"7bd9e7cc78fddcfdabfc795a78198aa2",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632469,
+            "county_id":9895094961,
+            "region_id":85672249
+        }
+    ],
+    "wof:id":9895094961,
+    "wof:lastmodified":1795895716,
+    "wof:name":"Arvalli",
+    "wof:parent_id":85672249,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-in",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    73.39194,
+    23.46203,
+    73.39194,
+    23.46203
+],
+  "geometry": {"coordinates":[73.39194,23.46203],"type":"Point"}
+}

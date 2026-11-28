@@ -1,0 +1,78 @@
+{
+  "id": 9895094973,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"94.09088,27.72973,94.09088,27.72973",
+    "geom:latitude":27.72973,
+    "geom:longitude":94.09088,
+    "iso:country":"IN",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 12572553 (Kamle): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/12572553"
+        },
+        {
+            "citation":"GeoNames division 12572553 (Kamle): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/12572553"
+        },
+        {
+            "citation":"GeoNames division 12572553 (Kamle): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12572553"
+        },
+        {
+            "citation":"GeoNames division 12572553 (Kamle): a level 2 division under GeoNames division 1278341 (State of Arun\u0101chal Pradesh).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12572553"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Kamle"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632469,
+        85632701,
+        85672259,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":12572553
+    },
+    "wof:country":"IN",
+    "wof:geomhash":"179f28251803c2b83832e230502fdb0b",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632469,
+            "county_id":9895094973,
+            "disputed_id":85632701,
+            "region_id":85672259
+        }
+    ],
+    "wof:id":9895094973,
+    "wof:lastmodified":1795895716,
+    "wof:name":"Kamle",
+    "wof:parent_id":85672259,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-in",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    94.09088,
+    27.72973,
+    94.09088,
+    27.72973
+],
+  "geometry": {"coordinates":[94.09088,27.72973],"type":"Point"}
+}

@@ -1,0 +1,76 @@
+{
+  "id": 9895094962,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"90.61602,25.89682,90.61602,25.89682",
+    "geom:latitude":25.89682,
+    "geom:longitude":90.61602,
+    "iso:country":"IN",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 11875538 (North Garo Hills): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/11875538"
+        },
+        {
+            "citation":"GeoNames division 11875538 (North Garo Hills): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/11875538"
+        },
+        {
+            "citation":"GeoNames division 11875538 (North Garo Hills): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11875538"
+        },
+        {
+            "citation":"GeoNames division 11875538 (North Garo Hills): a level 2 division under GeoNames division 1263207 (Megh\u0101laya).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/11875538"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "North Garo Hills"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632469,
+        85672193,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":11875538
+    },
+    "wof:country":"IN",
+    "wof:geomhash":"44d1d03e712ea223a57a465682219c5f",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632469,
+            "county_id":9895094962,
+            "region_id":85672193
+        }
+    ],
+    "wof:id":9895094962,
+    "wof:lastmodified":1795895716,
+    "wof:name":"North Garo Hills",
+    "wof:parent_id":85672193,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-in",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    90.61602,
+    25.89682,
+    90.61602,
+    25.89682
+],
+  "geometry": {"coordinates":[90.61602,25.89682],"type":"Point"}
+}
