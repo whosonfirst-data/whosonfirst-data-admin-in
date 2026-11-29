@@ -9,7 +9,20 @@
     "geom:bbox":"77.20063,28.50841,77.20063,28.50841",
     "geom:latitude":28.50841,
     "geom:longitude":77.20063,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"098",
+    "gn:asciiname":"Neb Sarai",
+    "gn:country_code":"IN",
+    "gn:dem":228,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13156993,
+    "gn:latitude":28.50841,
+    "gn:longitude":77.20063,
+    "gn:modification_date":"2024-12-31",
+    "gn:name":"Neb Sarai",
     "gn:population":15640,
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 890510431 (South Delhi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13156993: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13156993"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895092942,
-    "wof:lastmodified":1795747917,
+    "wof:lastmodified":1795932625,
     "wof:name":"Neb Sarai",
     "wof:parent_id":890510431,
     "wof:placetype":"locality",

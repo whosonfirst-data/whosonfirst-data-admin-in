@@ -9,7 +9,20 @@
     "geom:bbox":"79.48568,13.63229,79.48568,13.63229",
     "geom:latitude":13.63229,
     "geom:longitude":79.48568,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"752",
+    "gn:asciiname":"Tirupati NMA",
+    "gn:country_code":"IN",
+    "gn:dem":120,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13156775,
+    "gn:latitude":13.63229,
+    "gn:longitude":79.48568,
+    "gn:modification_date":"2024-12-30",
+    "gn:name":"Tirupati NMA",
     "gn:population":37968,
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 890508207 (Chittoor), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13156775: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13156775"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895092932,
-    "wof:lastmodified":1795747917,
+    "wof:lastmodified":1795932625,
     "wof:name":"Tirupati NMA",
     "wof:parent_id":890508207,
     "wof:placetype":"locality",

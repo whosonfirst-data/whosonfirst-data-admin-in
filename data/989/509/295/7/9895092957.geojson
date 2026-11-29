@@ -9,7 +9,20 @@
     "geom:bbox":"73.02759,21.61675,73.02759,21.61675",
     "geom:latitude":21.61675,
     "geom:longitude":73.02759,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"488",
+    "gn:asciiname":"Anklesvar INA",
+    "gn:country_code":"IN",
+    "gn:dem":15,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13157133,
+    "gn:latitude":21.61675,
+    "gn:longitude":73.02759,
+    "gn:modification_date":"2024-12-31",
+    "gn:name":"Anklesvar INA",
     "gn:population":24789,
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 890507571 (Bharuch), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13157133: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13157133"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895092957,
-    "wof:lastmodified":1795747917,
+    "wof:lastmodified":1795932625,
     "wof:name":"Anklesvar INA",
     "wof:parent_id":890507571,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"76.94258,29.36089,76.94258,29.36089",
     "geom:latitude":29.36089,
     "geom:longitude":76.94258,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"075",
+    "gn:asciiname":"Panipat Taraf Rajputan",
+    "gn:country_code":"IN",
+    "gn:dem":214,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13157157,
+    "gn:latitude":29.36089,
+    "gn:longitude":76.94258,
+    "gn:modification_date":"2024-12-31",
+    "gn:name":"Panipat Taraf Rajputan",
     "gn:population":28803,
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 890502583 (Panipat), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13157157: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13157157"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895092960,
-    "wof:lastmodified":1795747917,
+    "wof:lastmodified":1795932625,
     "wof:name":"Panipat Taraf Rajputan",
     "wof:parent_id":890502583,
     "wof:placetype":"locality",

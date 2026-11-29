@@ -9,7 +9,20 @@
     "geom:bbox":"76.96079,8.55142,76.96079,8.55142",
     "geom:latitude":8.55142,
     "geom:longitude":76.96079,
+    "gn:admin1_code":"13",
+    "gn:admin2_code":"601",
+    "gn:asciiname":"Kudappanakkunnu",
+    "gn:country_code":"IN",
+    "gn:dem":54,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13353571,
+    "gn:latitude":8.55142,
+    "gn:longitude":76.96079,
+    "gn:modification_date":"2025-05-24",
+    "gn:name":"Kudappanakkunnu",
     "gn:population":41583,
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 890508831 (Thiruvananthapuram), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13353571: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13353571"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895092973,
-    "wof:lastmodified":1795747917,
+    "wof:lastmodified":1795932625,
     "wof:name":"Kudappanakkunnu",
     "wof:parent_id":890508831,
     "wof:placetype":"locality",

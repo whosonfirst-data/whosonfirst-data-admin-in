@@ -9,7 +9,20 @@
     "geom:bbox":"85.18283,20.86544,85.18283,20.86544",
     "geom:latitude":20.86544,
     "geom:longitude":85.18283,
+    "gn:admin1_code":"21",
+    "gn:admin2_code":"384",
+    "gn:asciiname":"Nalco",
+    "gn:country_code":"IN",
+    "gn:dem":197,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12522811,
+    "gn:latitude":20.86544,
+    "gn:longitude":85.18283,
+    "gn:modification_date":"2025-08-05",
+    "gn:name":"Nalco",
     "gn:population":19644,
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108696151 (Anugul), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12522811: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12522811"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895092927,
-    "wof:lastmodified":1795747917,
+    "wof:lastmodified":1795932625,
     "wof:name":"Nalco",
     "wof:parent_id":1108696151,
     "wof:placetype":"locality",

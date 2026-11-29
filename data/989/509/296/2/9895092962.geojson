@@ -9,7 +9,20 @@
     "geom:bbox":"76.86265,30.33544,76.86265,30.33544",
     "geom:latitude":30.33544,
     "geom:longitude":76.86265,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"070",
+    "gn:asciiname":"Ambala Sadar",
+    "gn:country_code":"IN",
+    "gn:dem":265,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13157160,
+    "gn:latitude":30.33544,
+    "gn:longitude":76.86265,
+    "gn:modification_date":"2024-12-31",
+    "gn:name":"Ambala Sadar",
     "gn:population":104974,
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108695757 (Ambala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13157160: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13157160"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895092962,
-    "wof:lastmodified":1795747917,
+    "wof:lastmodified":1795932625,
     "wof:name":"Ambala Sadar",
     "wof:parent_id":1108695757,
     "wof:placetype":"locality",

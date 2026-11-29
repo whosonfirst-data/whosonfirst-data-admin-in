@@ -9,7 +9,20 @@
     "geom:bbox":"80.16809,17.26239,80.16809,17.26239",
     "geom:latitude":17.26239,
     "geom:longitude":80.16809,
+    "gn:admin1_code":"40",
+    "gn:admin2_code":"541",
+    "gn:asciiname":"Khanapuram Haveli",
+    "gn:country_code":"IN",
+    "gn:dem":114,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13494731,
+    "gn:latitude":17.26239,
+    "gn:longitude":80.16809,
+    "gn:modification_date":"2025-08-05",
+    "gn:name":"Khanapuram Haveli",
     "gn:population":53442,
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 890509771 (Khammam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13494731: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13494731"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895093006,
-    "wof:lastmodified":1795747917,
+    "wof:lastmodified":1795932625,
     "wof:name":"Khanapuram Haveli",
     "wof:parent_id":890509771,
     "wof:placetype":"locality",

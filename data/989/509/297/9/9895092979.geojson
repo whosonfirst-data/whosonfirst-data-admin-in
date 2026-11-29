@@ -9,7 +9,20 @@
     "geom:bbox":"75.29161,19.87609,75.29161,19.87609",
     "geom:latitude":19.87609,
     "geom:longitude":75.29161,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"515",
+    "gn:asciiname":"Aurangabad Cantonment",
+    "gn:country_code":"IN",
+    "gn:dem":534,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13353676,
+    "gn:latitude":19.87609,
+    "gn:longitude":75.29161,
+    "gn:modification_date":"2025-05-25",
+    "gn:name":"Aurangabad Cantonment",
     "gn:population":18051,
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108696303 (Aurangabad), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13353676: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13353676"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895092979,
-    "wof:lastmodified":1795747917,
+    "wof:lastmodified":1795932625,
     "wof:name":"Aurangabad Cantonment",
     "wof:parent_id":1108696303,
     "wof:placetype":"locality",

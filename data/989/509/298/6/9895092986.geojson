@@ -9,7 +9,20 @@
     "geom:bbox":"93.7388,25.89086,93.7388,25.89086",
     "geom:latitude":25.89086,
     "geom:longitude":93.7388,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"758",
+    "gn:asciiname":"Kuda",
+    "gn:country_code":"IN",
+    "gn:dem":142,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13494542,
+    "gn:latitude":25.89086,
+    "gn:longitude":93.7388,
+    "gn:modification_date":"2025-08-05",
+    "gn:name":"Kuda",
     "gn:population":16108,
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 890503387 (Dimapur), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13494542: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13494542"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895092986,
-    "wof:lastmodified":1795747917,
+    "wof:lastmodified":1795932625,
     "wof:name":"Kuda",
     "wof:parent_id":890503387,
     "wof:placetype":"locality",

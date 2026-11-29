@@ -9,7 +9,20 @@
     "geom:bbox":"78.10513,8.83868,78.10513,8.83868",
     "geom:latitude":8.83868,
     "geom:longitude":78.10513,
+    "gn:admin1_code":"25",
+    "gn:admin2_code":"627",
+    "gn:asciiname":"Sankaraperi",
+    "gn:country_code":"IN",
+    "gn:dem":13,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13494703,
+    "gn:latitude":8.83868,
+    "gn:longitude":78.10513,
+    "gn:modification_date":"2025-08-05",
+    "gn:name":"Sankaraperi",
     "gn:population":19844,
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 890510039 (Thoothukkudi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13494703: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13494703"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895092998,
-    "wof:lastmodified":1795747917,
+    "wof:lastmodified":1795932625,
     "wof:name":"Sankaraperi",
     "wof:parent_id":890510039,
     "wof:placetype":"locality",

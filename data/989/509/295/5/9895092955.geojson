@@ -9,7 +9,20 @@
     "geom:bbox":"69.61259,21.65414,69.61259,21.65414",
     "geom:latitude":21.65414,
     "geom:longitude":69.61259,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"478",
+    "gn:asciiname":"Khapat",
+    "gn:country_code":"IN",
+    "gn:dem":15,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13157124,
+    "gn:latitude":21.65414,
+    "gn:longitude":69.61259,
+    "gn:modification_date":"2024-12-31",
+    "gn:name":"Khapat",
     "gn:population":16744,
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 890504041 (Porbandar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13157124: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13157124"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895092955,
-    "wof:lastmodified":1795747917,
+    "wof:lastmodified":1795932625,
     "wof:name":"Khapat",
     "wof:parent_id":890504041,
     "wof:placetype":"locality",

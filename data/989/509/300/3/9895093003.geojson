@@ -9,7 +9,20 @@
     "geom:bbox":"79.12786,12.89509,79.12786,12.89509",
     "geom:latitude":12.89509,
     "geom:longitude":79.12786,
+    "gn:admin1_code":"25",
+    "gn:admin2_code":"605",
+    "gn:asciiname":"Allapuram",
+    "gn:country_code":"IN",
+    "gn:dem":230,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13494716,
+    "gn:latitude":12.89509,
+    "gn:longitude":79.12786,
+    "gn:modification_date":"2025-08-05",
+    "gn:name":"Allapuram",
     "gn:population":31211,
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 890501995 (Vellore), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13494716: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13494716"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895093003,
-    "wof:lastmodified":1795747917,
+    "wof:lastmodified":1795932625,
     "wof:name":"Allapuram",
     "wof:parent_id":890501995,
     "wof:placetype":"locality",

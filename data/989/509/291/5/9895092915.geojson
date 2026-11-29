@@ -9,7 +9,20 @@
     "geom:bbox":"75.9479,33.14584,75.9479,33.14584",
     "geom:latitude":33.14584,
     "geom:longitude":75.9479,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"018",
+    "gn:asciiname":"Bunjwah",
+    "gn:country_code":"IN",
+    "gn:dem":2625,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":10677907,
+    "gn:latitude":33.14584,
+    "gn:longitude":75.9479,
+    "gn:modification_date":"2026-03-24",
+    "gn:name":"Bunjwah",
     "gn:population":15899,
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108695729 (Kishtwar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 10677907: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/10677907"
         }
     ],
     "mz:is_current":1,
@@ -67,7 +85,7 @@
         }
     ],
     "wof:id":9895092915,
-    "wof:lastmodified":1795747917,
+    "wof:lastmodified":1795932625,
     "wof:name":"Bunjwah",
     "wof:parent_id":1108695729,
     "wof:placetype":"locality",

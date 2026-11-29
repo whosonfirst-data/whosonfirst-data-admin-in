@@ -9,7 +9,20 @@
     "geom:bbox":"74.78265,32.79844,74.78265,32.79844",
     "geom:latitude":32.79844,
     "geom:longitude":74.78265,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"021",
+    "gn:asciiname":"Raipur Domana",
+    "gn:country_code":"IN",
+    "gn:dem":302,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13353373,
+    "gn:latitude":32.79844,
+    "gn:longitude":74.78265,
+    "gn:modification_date":"2025-05-24",
+    "gn:name":"Raipur Domana",
     "gn:population":20238,
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108695733 (Jammu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13353373: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13353373"
         }
     ],
     "mz:is_current":1,
@@ -67,7 +85,7 @@
         }
     ],
     "wof:id":9895092965,
-    "wof:lastmodified":1795747917,
+    "wof:lastmodified":1795932625,
     "wof:name":"Raipur Domana",
     "wof:parent_id":1108695733,
     "wof:placetype":"locality",

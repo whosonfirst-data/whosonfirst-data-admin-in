@@ -9,7 +9,20 @@
     "geom:bbox":"77.26424,28.70493,77.26424,28.70493",
     "geom:latitude":28.70493,
     "geom:longitude":77.26424,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"092",
+    "gn:asciiname":"Mir Pur Turk",
+    "gn:country_code":"IN",
+    "gn:dem":202,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13156999,
+    "gn:latitude":28.70493,
+    "gn:longitude":77.26424,
+    "gn:modification_date":"2024-12-31",
+    "gn:name":"Mir Pur Turk",
     "gn:population":19098,
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108695769 (North East Delhi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13156999: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13156999"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895092945,
-    "wof:lastmodified":1795747917,
+    "wof:lastmodified":1795932625,
     "wof:name":"Mir Pur Turk",
     "wof:parent_id":1108695769,
     "wof:placetype":"locality",

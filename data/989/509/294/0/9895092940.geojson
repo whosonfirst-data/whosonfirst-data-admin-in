@@ -9,7 +9,20 @@
     "geom:bbox":"81.80187,21.55324,81.80187,21.55324",
     "geom:latitude":21.55324,
     "geom:longitude":81.80187,
+    "gn:admin1_code":"37",
+    "gn:admin2_code":"410",
+    "gn:asciiname":"Tilda Newra",
+    "gn:country_code":"IN",
+    "gn:dem":283,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13156960,
+    "gn:latitude":21.55324,
+    "gn:longitude":81.80187,
+    "gn:modification_date":"2024-12-31",
+    "gn:name":"Tilda Newra",
     "gn:population":36682,
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108696189 (Raipur), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13156960: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13156960"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895092940,
-    "wof:lastmodified":1795747917,
+    "wof:lastmodified":1795932625,
     "wof:name":"Tilda Newra",
     "wof:parent_id":1108696189,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"95.31407,27.3578,95.31407,27.3578",
     "geom:latitude":27.3578,
     "geom:longitude":95.31407,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"310",
+    "gn:asciiname":"Duliajan Oil Town",
+    "gn:country_code":"IN",
+    "gn:dem":110,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13156908,
+    "gn:latitude":27.3578,
+    "gn:longitude":95.31407,
+    "gn:modification_date":"2024-12-31",
+    "gn:name":"Duliajan Oil Town",
     "gn:population":28626,
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 890502661 (Dibrugarh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13156908: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13156908"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895092934,
-    "wof:lastmodified":1795747917,
+    "wof:lastmodified":1795932625,
     "wof:name":"Duliajan Oil Town",
     "wof:parent_id":890502661,
     "wof:placetype":"locality",

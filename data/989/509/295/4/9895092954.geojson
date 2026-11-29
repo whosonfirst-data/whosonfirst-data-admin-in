@@ -9,7 +9,20 @@
     "geom:bbox":"72.9583,20.95078,72.9583,20.95078",
     "geom:latitude":20.95078,
     "geom:longitude":72.9583,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"490",
+    "gn:asciiname":"Kabilpor",
+    "gn:country_code":"IN",
+    "gn:dem":19,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13157120,
+    "gn:latitude":20.95078,
+    "gn:longitude":72.9583,
+    "gn:modification_date":"2024-12-31",
+    "gn:name":"Kabilpor",
     "gn:population":15699,
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 890510757 (Navsari), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13157120: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13157120"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895092954,
-    "wof:lastmodified":1795747917,
+    "wof:lastmodified":1795932625,
     "wof:name":"Kabilpor",
     "wof:parent_id":890510757,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"93.97461,24.71105,93.97461,24.71105",
     "geom:latitude":24.71105,
     "geom:longitude":93.97461,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"276",
+    "gn:asciiname":"Keirao Bitra",
+    "gn:country_code":"IN",
+    "gn:dem":776,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12523370,
+    "gn:latitude":24.71105,
+    "gn:longitude":93.97461,
+    "gn:modification_date":"2025-08-05",
+    "gn:name":"Keirao Bitra",
     "gn:population":24900,
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108695999 (Thoubal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12523370: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12523370"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895092929,
-    "wof:lastmodified":1795747917,
+    "wof:lastmodified":1795932625,
     "wof:name":"Keirao Bitra",
     "wof:parent_id":1108695999,
     "wof:placetype":"locality",

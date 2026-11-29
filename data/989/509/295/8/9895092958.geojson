@@ -9,7 +9,20 @@
     "geom:bbox":"72.93106,20.36006,72.93106,20.36006",
     "geom:latitude":20.36006,
     "geom:longitude":72.93106,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"491",
+    "gn:asciiname":"Vapi INA",
+    "gn:country_code":"IN",
+    "gn:dem":21,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13157138,
+    "gn:latitude":20.36006,
+    "gn:longitude":72.93106,
+    "gn:modification_date":"2024-12-31",
+    "gn:name":"Vapi INA",
     "gn:population":34162,
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108696279 (Valsad), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13157138: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13157138"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895092958,
-    "wof:lastmodified":1795747917,
+    "wof:lastmodified":1795932625,
     "wof:name":"Vapi INA",
     "wof:parent_id":1108696279,
     "wof:placetype":"locality",

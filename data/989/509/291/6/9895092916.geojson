@@ -9,7 +9,20 @@
     "geom:bbox":"77.27551,8.28486,77.27551,8.28486",
     "geom:latitude":8.28486,
     "geom:longitude":77.27551,
+    "gn:admin1_code":"25",
+    "gn:admin2_code":"629",
+    "gn:asciiname":"Kattatturai",
+    "gn:country_code":"IN",
+    "gn:dem":73,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11655528,
+    "gn:latitude":8.28486,
+    "gn:longitude":77.27551,
+    "gn:modification_date":"2025-08-05",
+    "gn:name":"K\u0101ttatturai",
     "gn:population":17271,
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 890503399 (Kanniyakumari), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11655528: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11655528"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895092916,
-    "wof:lastmodified":1795747917,
+    "wof:lastmodified":1795932625,
     "wof:name":"K\u0101ttatturai",
     "wof:parent_id":890503399,
     "wof:placetype":"locality",

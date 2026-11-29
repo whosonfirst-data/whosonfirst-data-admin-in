@@ -9,7 +9,20 @@
     "geom:bbox":"77.24062,8.29957,77.24062,8.29957",
     "geom:latitude":8.29957,
     "geom:longitude":77.24062,
+    "gn:admin1_code":"25",
+    "gn:admin2_code":"629",
+    "gn:asciiname":"Unnamalaikadai",
+    "gn:country_code":"IN",
+    "gn:dem":78,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13494709,
+    "gn:latitude":8.29957,
+    "gn:longitude":77.24062,
+    "gn:modification_date":"2025-08-05",
+    "gn:name":"Unnamalaikadai",
     "gn:population":23656,
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 890503399 (Kanniyakumari), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13494709: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13494709"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895093001,
-    "wof:lastmodified":1795747917,
+    "wof:lastmodified":1795932625,
     "wof:name":"Unnamalaikadai",
     "wof:parent_id":890503399,
     "wof:placetype":"locality",

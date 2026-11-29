@@ -9,7 +9,20 @@
     "geom:bbox":"91.5243,26.24942,91.5243,26.24942",
     "geom:latitude":26.24942,
     "geom:longitude":91.5243,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"321",
+    "gn:asciiname":"Niz-Hajo",
+    "gn:country_code":"IN",
+    "gn:dem":36,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13156905,
+    "gn:latitude":26.24942,
+    "gn:longitude":91.5243,
+    "gn:modification_date":"2024-12-31",
+    "gn:name":"Niz-Hajo",
     "gn:population":15188,
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 890507429 (Kamrup), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13156905: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13156905"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895092933,
-    "wof:lastmodified":1795747917,
+    "wof:lastmodified":1795932625,
     "wof:name":"Niz-Hajo",
     "wof:parent_id":890507429,
     "wof:placetype":"locality",

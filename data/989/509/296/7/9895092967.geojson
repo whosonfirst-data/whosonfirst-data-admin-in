@@ -9,7 +9,20 @@
     "geom:bbox":"86.78477,23.7486,86.78477,23.7486",
     "geom:latitude":23.7486,
     "geom:longitude":86.78477,
+    "gn:admin1_code":"38",
+    "gn:admin2_code":"354",
+    "gn:asciiname":"Siuliban",
+    "gn:country_code":"IN",
+    "gn:dem":129,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13353437,
+    "gn:latitude":23.7486,
+    "gn:longitude":86.78477,
+    "gn:modification_date":"2025-05-24",
+    "gn:name":"Siuliban",
     "gn:population":24202,
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 890505787 (Dhanbad), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13353437: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13353437"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895092967,
-    "wof:lastmodified":1795747917,
+    "wof:lastmodified":1795932625,
     "wof:name":"Siuliban",
     "wof:parent_id":890505787,
     "wof:placetype":"locality",

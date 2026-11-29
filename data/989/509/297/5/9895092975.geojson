@@ -9,7 +9,20 @@
     "geom:bbox":"76.53127,9.61827,76.53127,9.61827",
     "geom:latitude":9.61827,
     "geom:longitude":76.53127,
+    "gn:admin1_code":"13",
+    "gn:admin2_code":"597",
+    "gn:asciiname":"Perumbaikad",
+    "gn:country_code":"IN",
+    "gn:dem":11,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13353573,
+    "gn:latitude":9.61827,
+    "gn:longitude":76.53127,
+    "gn:modification_date":"2025-05-24",
+    "gn:name":"Perumbaikad",
     "gn:population":42839,
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108696345 (Kottayam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13353573: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13353573"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895092975,
-    "wof:lastmodified":1795747917,
+    "wof:lastmodified":1795932625,
     "wof:name":"Perumbaikad",
     "wof:parent_id":1108696345,
     "wof:placetype":"locality",

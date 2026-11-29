@@ -9,7 +9,20 @@
     "geom:bbox":"76.98831,29.41607,76.98831,29.41607",
     "geom:latitude":29.41607,
     "geom:longitude":76.98831,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"075",
+    "gn:asciiname":"Panipat Taraf Makhdum Zadgan",
+    "gn:country_code":"IN",
+    "gn:dem":210,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13157159,
+    "gn:latitude":29.41607,
+    "gn:longitude":76.98831,
+    "gn:modification_date":"2024-12-31",
+    "gn:name":"Panipat Taraf Makhdum Zadgan",
     "gn:population":67998,
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 890502583 (Panipat), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13157159: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13157159"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895092961,
-    "wof:lastmodified":1795747917,
+    "wof:lastmodified":1795932625,
     "wof:name":"Panipat Taraf Makhdum Zadgan",
     "wof:parent_id":890502583,
     "wof:placetype":"locality",

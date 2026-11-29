@@ -9,7 +9,20 @@
     "geom:bbox":"80.37514,26.45942,80.37514,26.45942",
     "geom:latitude":26.45942,
     "geom:longitude":80.37514,
+    "gn:admin1_code":"36",
+    "gn:admin2_code":"164",
+    "gn:asciiname":"Kanpur Cantonment",
+    "gn:country_code":"IN",
+    "gn:dem":110,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13645699,
+    "gn:latitude":26.45942,
+    "gn:longitude":80.37514,
+    "gn:modification_date":"2026-06-11",
+    "gn:name":"Kanpur Cantonment",
     "gn:population":108534,
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 890504051 (Kanpur Nagar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13645699: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13645699"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895093009,
-    "wof:lastmodified":1795747917,
+    "wof:lastmodified":1795932625,
     "wof:name":"Kanpur Cantonment",
     "wof:parent_id":890504051,
     "wof:placetype":"locality",
