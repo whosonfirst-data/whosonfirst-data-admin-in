@@ -9,7 +9,19 @@
     "geom:bbox":"70.873194,20.051851,73.219517,20.772226",
     "geom:latitude":20.253016,
     "geom:longitude":72.917525,
+    "gn:admin1_code":"52",
+    "gn:asciiname":"Dadra and Nagar Haveli and Daman and Diu",
+    "gn:country_code":"IN",
+    "gn:dem":16,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":12165662,
+    "gn:latitude":20.42587,
+    "gn:longitude":72.85112,
+    "gn:modification_date":"2023-01-01",
+    "gn:name":"Dadra and Nagar Haveli and Daman and Diu",
     "gn:population":585764,
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The union of the Who's On First county records Daman (890507645), Diu (1108696285), Dadra & Nagar Haveli (1108696287). The members are the three district records of the two former union territories: Daman and Diu, whose parent was Daman and Diu, and Dadra & Nagar Haveli, whose parent was Dadra and Nagar Haveli.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 12165662: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12165662"
         }
     ],
     "mz:is_current":1,
@@ -59,7 +76,7 @@
         }
     ],
     "wof:id":9895094846,
-    "wof:lastmodified":1795842388,
+    "wof:lastmodified":1795932625,
     "wof:name":"Dadra and Nagar Haveli and Daman and Diu",
     "wof:parent_id":85632469,
     "wof:placetype":"region",
