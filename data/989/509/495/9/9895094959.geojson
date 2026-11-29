@@ -9,7 +9,20 @@
     "geom:bbox":"69.65498,22.20253,69.65498,22.20253",
     "geom:latitude":22.20253,
     "geom:longitude":69.65498,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"674",
+    "gn:asciiname":"Devbhumi Dwarka",
+    "gn:country_code":"IN",
+    "gn:dem":50,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":11875527,
+    "gn:latitude":22.20253,
+    "gn:longitude":69.65498,
+    "gn:modification_date":"2018-05-26",
+    "gn:name":"Devbhumi Dwarka",
     "gn:population":752484,
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"GeoNames division 11875527 (Devbhumi Dwarka): a level 2 division under GeoNames division 1270770 (State of Gujar\u0101t).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/11875527"
+        },
+        {
+            "citation":"GeoNames row 11875527: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/11875527"
         }
     ],
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895094959,
-    "wof:lastmodified":1795895716,
+    "wof:lastmodified":1795932625,
     "wof:name":"Devbhumi Dwarka",
     "wof:parent_id":85672249,
     "wof:placetype":"county",

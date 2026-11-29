@@ -9,7 +9,20 @@
     "geom:bbox":"92.96551,22.97644,92.96551,22.97644",
     "geom:latitude":22.97644,
     "geom:longitude":92.96551,
+    "gn:admin1_code":"31",
+    "gn:admin2_code":"726",
+    "gn:asciiname":"Hnahthial",
+    "gn:country_code":"IN",
+    "gn:dem":695,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":12572557,
+    "gn:latitude":22.97644,
+    "gn:longitude":92.96551,
+    "gn:modification_date":"2023-12-22",
+    "gn:name":"Hnahthial",
     "gn:population":28488,
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"GeoNames division 12572557 (Hnahthial): a level 2 division under GeoNames division 1262963 (Mizoram).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12572557"
+        },
+        {
+            "citation":"GeoNames row 12572557: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/12572557"
         }
     ],
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895094976,
-    "wof:lastmodified":1795895716,
+    "wof:lastmodified":1795932625,
     "wof:name":"Hnahthial",
     "wof:parent_id":85672263,
     "wof:placetype":"county",

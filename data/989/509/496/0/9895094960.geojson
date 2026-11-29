@@ -9,6 +9,19 @@
     "geom:bbox":"73.60848,23.13057,73.60848,23.13057",
     "geom:latitude":23.13057,
     "geom:longitude":73.60848,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"669",
+    "gn:asciiname":"Mahisagar",
+    "gn:country_code":"IN",
+    "gn:dem":99,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":11875528,
+    "gn:latitude":23.13057,
+    "gn:longitude":73.60848,
+    "gn:modification_date":"2018-05-28",
+    "gn:name":"Mahisagar",
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 11875528 (Mahisagar): a level 2 division under GeoNames division 1270770 (State of Gujar\u0101t).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/11875528"
+        },
+        {
+            "citation":"GeoNames row 11875528: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/11875528"
         }
     ],
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895094960,
-    "wof:lastmodified":1795895716,
+    "wof:lastmodified":1795932625,
     "wof:name":"Mahisagar",
     "wof:parent_id":85672249,
     "wof:placetype":"county",

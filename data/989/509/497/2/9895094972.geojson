@@ -9,7 +9,20 @@
     "geom:bbox":"93.03567,27.10528,93.03567,27.10528",
     "geom:latitude":27.10528,
     "geom:longitude":93.03567,
+    "gn:admin1_code":"30",
+    "gn:admin2_code":"783",
+    "gn:asciiname":"Pakke Kessang",
+    "gn:country_code":"IN",
+    "gn:dem":699,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":12572547,
+    "gn:latitude":27.10528,
+    "gn:longitude":93.03567,
+    "gn:modification_date":"2023-09-22",
+    "gn:name":"Pakke Kessang",
     "gn:population":15358,
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"GeoNames division 12572547 (Pakke Kessang): a level 2 division under GeoNames division 1278341 (State of Arun\u0101chal Pradesh).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12572547"
+        },
+        {
+            "citation":"GeoNames row 12572547: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/12572547"
         }
     ],
@@ -60,7 +78,7 @@
         }
     ],
     "wof:id":9895094972,
-    "wof:lastmodified":1795895716,
+    "wof:lastmodified":1795932625,
     "wof:name":"Pakke Kessang",
     "wof:parent_id":85672259,
     "wof:placetype":"county",

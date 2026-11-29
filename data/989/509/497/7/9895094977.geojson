@@ -9,7 +9,20 @@
     "geom:bbox":"82.21346,17.88659,82.21346,17.88659",
     "geom:latitude":17.88659,
     "geom:longitude":82.21346,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"745",
+    "gn:asciiname":"Alluri Sitharama Raju",
+    "gn:country_code":"IN",
+    "gn:dem":853,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":12680239,
+    "gn:latitude":17.88659,
+    "gn:longitude":82.21346,
+    "gn:modification_date":"2024-10-20",
+    "gn:name":"Alluri Sitharama Raju",
     "gn:population":1004047,
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"GeoNames division 12680239 (Alluri Sitharama Raju): a level 2 division under GeoNames division 1278629 (State of Andhra Pradesh).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12680239"
+        },
+        {
+            "citation":"GeoNames row 12680239: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/12680239"
         }
     ],
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895094977,
-    "wof:lastmodified":1795895716,
+    "wof:lastmodified":1795932625,
     "wof:name":"Alluri Sitharama Raju",
     "wof:parent_id":85672141,
     "wof:placetype":"county",

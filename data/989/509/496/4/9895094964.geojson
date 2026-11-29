@@ -9,6 +9,19 @@
     "geom:bbox":"86.97852,23.68127,86.97852,23.68127",
     "geom:latitude":23.68127,
     "geom:longitude":86.97852,
+    "gn:admin1_code":"28",
+    "gn:admin2_code":"704",
+    "gn:asciiname":"Paschim Bardhaman",
+    "gn:country_code":"IN",
+    "gn:dem":126,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":11875580,
+    "gn:latitude":23.68127,
+    "gn:longitude":86.97852,
+    "gn:modification_date":"2018-05-26",
+    "gn:name":"Paschim Bardhaman",
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 11875580 (Paschim Bardhaman): a level 2 division under GeoNames division 1252881 (West Bengal).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/11875580"
+        },
+        {
+            "citation":"GeoNames row 11875580: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/11875580"
         }
     ],
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895094964,
-    "wof:lastmodified":1795895716,
+    "wof:lastmodified":1795932625,
     "wof:name":"Paschim Bardhaman",
     "wof:parent_id":85672219,
     "wof:placetype":"county",

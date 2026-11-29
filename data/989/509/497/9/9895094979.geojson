@@ -9,7 +9,20 @@
     "geom:bbox":"82.08271,16.6422,82.08271,16.6422",
     "geom:latitude":16.6422,
     "geom:longitude":82.08271,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"747",
+    "gn:asciiname":"Konaseema",
+    "gn:country_code":"IN",
+    "gn:dem":11,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":12680249,
+    "gn:latitude":16.6422,
+    "gn:longitude":82.08271,
+    "gn:modification_date":"2023-12-16",
+    "gn:name":"Konaseema",
     "gn:population":1719093,
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"GeoNames division 12680249 (Konaseema): a level 2 division under GeoNames division 1278629 (State of Andhra Pradesh).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12680249"
+        },
+        {
+            "citation":"GeoNames row 12680249: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/12680249"
         }
     ],
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895094979,
-    "wof:lastmodified":1795895716,
+    "wof:lastmodified":1795932625,
     "wof:name":"Konaseema",
     "wof:parent_id":85672141,
     "wof:placetype":"county",

@@ -9,6 +9,19 @@
     "geom:bbox":"91.34328,23.60635,91.34328,23.60635",
     "geom:latitude":23.60635,
     "geom:longitude":91.34328,
+    "gn:admin1_code":"26",
+    "gn:admin2_code":"653",
+    "gn:asciiname":"Sepahijala",
+    "gn:country_code":"IN",
+    "gn:dem":42,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":11875564,
+    "gn:latitude":23.60635,
+    "gn:longitude":91.34328,
+    "gn:modification_date":"2018-05-28",
+    "gn:name":"Sepahijala",
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 11875564 (Sepahijala): a level 2 division under GeoNames division 1254169 (Tripura).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/11875564"
+        },
+        {
+            "citation":"GeoNames row 11875564: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/11875564"
         }
     ],
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895094963,
-    "wof:lastmodified":1795895716,
+    "wof:lastmodified":1795932625,
     "wof:name":"Sepahijala",
     "wof:parent_id":85672267,
     "wof:placetype":"county",

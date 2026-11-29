@@ -9,7 +9,20 @@
     "geom:bbox":"76.04406,14.94249,76.04406,14.94249",
     "geom:latitude":14.94249,
     "geom:longitude":76.04406,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"738",
+    "gn:asciiname":"Vijayanagar",
+    "gn:country_code":"IN",
+    "gn:dem":616,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":12680266,
+    "gn:latitude":14.94249,
+    "gn:longitude":76.04406,
+    "gn:modification_date":"2023-12-16",
+    "gn:name":"Vijayanagar",
     "gn:population":1353628,
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"GeoNames division 12680266 (Vijayanagar): a level 2 division under GeoNames division 1267701 (State of Karnataka).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12680266"
+        },
+        {
+            "citation":"GeoNames row 12680266: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/12680266"
         }
     ],
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895094984,
-    "wof:lastmodified":1795895716,
+    "wof:lastmodified":1795932625,
     "wof:name":"Vijayanagar",
     "wof:parent_id":85672165,
     "wof:placetype":"county",

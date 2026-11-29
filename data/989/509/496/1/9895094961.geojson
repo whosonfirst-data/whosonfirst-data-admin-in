@@ -9,6 +9,19 @@
     "geom:bbox":"73.39194,23.46203,73.39194,23.46203",
     "geom:latitude":23.46203,
     "geom:longitude":73.39194,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"672",
+    "gn:asciiname":"Arvalli",
+    "gn:country_code":"IN",
+    "gn:dem":171,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":11875529,
+    "gn:latitude":23.46203,
+    "gn:longitude":73.39194,
+    "gn:modification_date":"2018-07-13",
+    "gn:name":"Arvalli",
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 11875529 (Arvalli): a level 2 division under GeoNames division 1270770 (State of Gujar\u0101t).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/11875529"
+        },
+        {
+            "citation":"GeoNames row 11875529: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/11875529"
         }
     ],
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895094961,
-    "wof:lastmodified":1795895716,
+    "wof:lastmodified":1795932625,
     "wof:name":"Arvalli",
     "wof:parent_id":85672249,
     "wof:placetype":"county",

@@ -9,6 +9,19 @@
     "geom:bbox":"93.12085,24.80435,93.12085,24.80435",
     "geom:latitude":24.80435,
     "geom:longitude":93.12085,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"713",
+    "gn:asciiname":"Jiribam",
+    "gn:country_code":"IN",
+    "gn:dem":37,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":11875583,
+    "gn:latitude":24.80435,
+    "gn:longitude":93.12085,
+    "gn:modification_date":"2023-07-01",
+    "gn:name":"Jiribam",
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 11875583 (Jiribam): a level 2 division under GeoNames division 1263706 (Manipur).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/11875583"
+        },
+        {
+            "citation":"GeoNames row 11875583: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/11875583"
         }
     ],
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895094965,
-    "wof:lastmodified":1795895716,
+    "wof:lastmodified":1795932625,
     "wof:name":"Jiribam",
     "wof:parent_id":85672183,
     "wof:placetype":"county",

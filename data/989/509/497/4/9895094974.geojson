@@ -9,6 +9,19 @@
     "geom:bbox":"94.73293,27.92641,94.73293,27.92641",
     "geom:latitude":27.92641,
     "geom:longitude":94.73293,
+    "gn:admin1_code":"30",
+    "gn:admin2_code":"784",
+    "gn:asciiname":"Lepa Rada",
+    "gn:country_code":"IN",
+    "gn:dem":712,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":12572554,
+    "gn:latitude":27.92641,
+    "gn:longitude":94.73293,
+    "gn:modification_date":"2023-09-22",
+    "gn:name":"Lepa Rada",
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 12572554 (Lepa Rada): a level 2 division under GeoNames division 1278341 (State of Arun\u0101chal Pradesh).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12572554"
+        },
+        {
+            "citation":"GeoNames row 12572554: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/12572554"
         }
     ],
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895094974,
-    "wof:lastmodified":1795895716,
+    "wof:lastmodified":1795932625,
     "wof:name":"Lepa Rada",
     "wof:parent_id":85672259,
     "wof:placetype":"county",

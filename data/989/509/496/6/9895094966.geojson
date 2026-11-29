@@ -9,6 +9,19 @@
     "geom:bbox":"93.38559,24.65686,93.38559,24.65686",
     "geom:latitude":24.65686,
     "geom:longitude":93.38559,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"714",
+    "gn:asciiname":"Noney",
+    "gn:country_code":"IN",
+    "gn:dem":775,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":11875585,
+    "gn:latitude":24.65686,
+    "gn:longitude":93.38559,
+    "gn:modification_date":"2023-07-01",
+    "gn:name":"Noney",
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 11875585 (Noney): a level 2 division under GeoNames division 1263706 (Manipur).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/11875585"
+        },
+        {
+            "citation":"GeoNames row 11875585: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/11875585"
         }
     ],
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895094966,
-    "wof:lastmodified":1795895716,
+    "wof:lastmodified":1795932625,
     "wof:name":"Noney",
     "wof:parent_id":85672183,
     "wof:placetype":"county",

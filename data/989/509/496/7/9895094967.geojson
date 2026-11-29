@@ -9,6 +9,19 @@
     "geom:bbox":"94.5148,24.85262,94.5148,24.85262",
     "geom:latitude":24.85262,
     "geom:longitude":94.5148,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"717",
+    "gn:asciiname":"Kamjong",
+    "gn:country_code":"IN",
+    "gn:dem":1569,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":11875587,
+    "gn:latitude":24.85262,
+    "gn:longitude":94.5148,
+    "gn:modification_date":"2023-07-01",
+    "gn:name":"Kamjong",
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 11875587 (Kamjong): a level 2 division under GeoNames division 1263706 (Manipur).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/11875587"
+        },
+        {
+            "citation":"GeoNames row 11875587: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/11875587"
         }
     ],
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895094967,
-    "wof:lastmodified":1795895716,
+    "wof:lastmodified":1795932625,
     "wof:name":"Kamjong",
     "wof:parent_id":85672183,
     "wof:placetype":"county",

@@ -9,6 +9,19 @@
     "geom:bbox":"94.21483,24.40904,94.21483,24.40904",
     "geom:latitude":24.40904,
     "geom:longitude":94.21483,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"716",
+    "gn:asciiname":"Tengnoupal",
+    "gn:country_code":"IN",
+    "gn:dem":883,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":11875595,
+    "gn:latitude":24.40904,
+    "gn:longitude":94.21483,
+    "gn:modification_date":"2023-09-24",
+    "gn:name":"Tengnoupal",
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 11875595 (Tengnoupal): a level 2 division under GeoNames division 1263706 (Manipur).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/11875595"
+        },
+        {
+            "citation":"GeoNames row 11875595: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/11875595"
         }
     ],
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895094969,
-    "wof:lastmodified":1795895716,
+    "wof:lastmodified":1795932625,
     "wof:name":"Tengnoupal",
     "wof:parent_id":85672183,
     "wof:placetype":"county",

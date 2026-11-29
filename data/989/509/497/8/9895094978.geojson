@@ -9,7 +9,20 @@
     "geom:bbox":"78.64818,13.90949,78.64818,13.90949",
     "geom:latitude":13.90949,
     "geom:longitude":78.64818,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"753",
+    "gn:asciiname":"Annamayya",
+    "gn:country_code":"IN",
+    "gn:dem":519,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":12680241,
+    "gn:latitude":13.90949,
+    "gn:longitude":78.64818,
+    "gn:modification_date":"2023-12-17",
+    "gn:name":"Annamayya",
     "gn:population":1697308,
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"GeoNames division 12680241 (Annamayya): a level 2 division under GeoNames division 1278629 (State of Andhra Pradesh).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12680241"
+        },
+        {
+            "citation":"GeoNames row 12680241: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/12680241"
         }
     ],
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895094978,
-    "wof:lastmodified":1795895716,
+    "wof:lastmodified":1795932625,
     "wof:name":"Annamayya",
     "wof:parent_id":85672141,
     "wof:placetype":"county",

@@ -9,6 +9,19 @@
     "geom:bbox":"93.63373,27.69489,93.63373,27.69489",
     "geom:latitude":27.69489,
     "geom:longitude":93.63373,
+    "gn:admin1_code":"30",
+    "gn:admin2_code":"677",
+    "gn:asciiname":"Kra Daadi",
+    "gn:country_code":"IN",
+    "gn:dem":944,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":11875510,
+    "gn:latitude":27.69489,
+    "gn:longitude":93.63373,
+    "gn:modification_date":"2023-07-02",
+    "gn:name":"Kra Daadi",
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 11875510 (Kra Daadi): a level 2 division under GeoNames division 1278341 (State of Arun\u0101chal Pradesh).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/11875510"
+        },
+        {
+            "citation":"GeoNames row 11875510: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/11875510"
         }
     ],
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895094958,
-    "wof:lastmodified":1795895716,
+    "wof:lastmodified":1795932625,
     "wof:name":"Kra Daadi",
     "wof:parent_id":85672259,
     "wof:placetype":"county",

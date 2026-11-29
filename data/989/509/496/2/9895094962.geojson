@@ -9,6 +9,19 @@
     "geom:bbox":"90.61602,25.89682,90.61602,25.89682",
     "geom:latitude":25.89682,
     "geom:longitude":90.61602,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"656",
+    "gn:asciiname":"North Garo Hills",
+    "gn:country_code":"IN",
+    "gn:dem":58,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":11875538,
+    "gn:latitude":25.89682,
+    "gn:longitude":90.61602,
+    "gn:modification_date":"2018-05-26",
+    "gn:name":"North Garo Hills",
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 11875538 (North Garo Hills): a level 2 division under GeoNames division 1263207 (Megh\u0101laya).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/11875538"
+        },
+        {
+            "citation":"GeoNames row 11875538: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/11875538"
         }
     ],
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895094962,
-    "wof:lastmodified":1795895716,
+    "wof:lastmodified":1795932625,
     "wof:name":"North Garo Hills",
     "wof:parent_id":85672193,
     "wof:placetype":"county",

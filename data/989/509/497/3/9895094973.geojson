@@ -9,6 +9,19 @@
     "geom:bbox":"94.09088,27.72973,94.09088,27.72973",
     "geom:latitude":27.72973,
     "geom:longitude":94.09088,
+    "gn:admin1_code":"30",
+    "gn:admin2_code":"778",
+    "gn:asciiname":"Kamle",
+    "gn:country_code":"IN",
+    "gn:dem":1084,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":12572553,
+    "gn:latitude":27.72973,
+    "gn:longitude":94.09088,
+    "gn:modification_date":"2023-09-22",
+    "gn:name":"Kamle",
+    "gn:timezone":"Asia/Kolkata",
     "iso:country":"IN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 12572553 (Kamle): a level 2 division under GeoNames division 1278341 (State of Arun\u0101chal Pradesh).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12572553"
+        },
+        {
+            "citation":"GeoNames row 12572553: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/12572553"
         }
     ],
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895094973,
-    "wof:lastmodified":1795895716,
+    "wof:lastmodified":1795932625,
     "wof:name":"Kamle",
     "wof:parent_id":85672259,
     "wof:placetype":"county",
